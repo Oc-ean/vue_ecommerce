@@ -1,0 +1,10 @@
+/* Light mode */
+html {
+  --el-bg-color: #ffffff;
+}
+
+/* Dark mode */
+html.dark {
+  --el-bg-color: #1f2937;
+}
+

@@ -1,0 +1,8 @@
+[
+  {
+    "origin": ["http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:8080", "http://127.0.0.1:8080", "https://YOUR_PRODUCTION_DOMAIN.com"],
+    "method": ["GET", "PUT", "POST", "DELETE", "HEAD"],
+    "responseHeader": ["Content-Type", "x-goog-meta-custom-header", "Authorization"],
+    "maxAgeSeconds": 3600
+  }
+]
